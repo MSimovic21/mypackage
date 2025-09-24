@@ -13,3 +13,5 @@ Suggests:
     knitr,
     rmarkdown
 VignetteBuilder: knitr
+URL: https://github.com/MSimovic21/mypackage
+BugReports: https://github.com/MSimovic21/mypackage/issues
